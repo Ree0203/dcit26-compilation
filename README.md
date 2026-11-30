@@ -5,7 +5,7 @@ Emerging Technologies
 * https://snack.expo.io/@ree0203/donceras_lab1
 * https://snack.expo.io/@ree0203/donceras_lab2
 * https://snack.expo.io/@ree0203/donceras_lab3
-* https://snack.expo.io/@ree0203/donceras_lab4
+* https://snack.expo.io/@ree0203/donceras_deb4
 * https://snack.expo.io/@ree0203/donceras_lab5
 * https://snack.expo.io/@ree0203/donceras_lab6
 * https://snack.expo.io/@ree0203/donceras_lab7
